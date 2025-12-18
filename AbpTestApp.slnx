@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AbpTestApp.Application.Contracts/AbpTestApp.Application.Contracts.csproj" />
+    <Project Path="src/AbpTestApp.Application/AbpTestApp.Application.csproj" />
+    <Project Path="src/AbpTestApp.AuthServer/AbpTestApp.AuthServer.csproj" />
+    <Project Path="src/AbpTestApp.Blazor.Client/AbpTestApp.Blazor.Client.csproj" />
+    <Project Path="src/AbpTestApp.Blazor.Server.Tiered/AbpTestApp.Blazor.Server.Tiered.csproj" />
+    <Project Path="src/AbpTestApp.Blazor.Server/AbpTestApp.Blazor.Server.csproj" />
+    <Project Path="src/AbpTestApp.Blazor.WebApp.Client/AbpTestApp.Blazor.WebApp.Client.csproj" />
+    <Project Path="src/AbpTestApp.Blazor.WebApp.Tiered.Client/AbpTestApp.Blazor.WebApp.Tiered.Client.csproj" />
+    <Project Path="src/AbpTestApp.Blazor.WebApp.Tiered/AbpTestApp.Blazor.WebApp.Tiered.csproj" />
+    <Project Path="src/AbpTestApp.Blazor.WebApp/AbpTestApp.Blazor.WebApp.csproj" />
+    <Project Path="src/AbpTestApp.Blazor/AbpTestApp.Blazor.csproj" />
+    <Project Path="src/AbpTestApp.DbMigrator/AbpTestApp.DbMigrator.csproj" />
+    <Project Path="src/AbpTestApp.Domain.Shared/AbpTestApp.Domain.Shared.csproj" />
+    <Project Path="src/AbpTestApp.Domain/AbpTestApp.Domain.csproj" />
+    <Project Path="src/AbpTestApp.EntityFrameworkCore/AbpTestApp.EntityFrameworkCore.csproj" />
+    <Project Path="src/AbpTestApp.HttpApi.Client/AbpTestApp.HttpApi.Client.csproj" />
+    <Project Path="src/AbpTestApp.HttpApi.Host/AbpTestApp.HttpApi.Host.csproj" />
+    <Project Path="src/AbpTestApp.HttpApi.HostWithIds/AbpTestApp.HttpApi.HostWithIds.csproj" />
+    <Project Path="src/AbpTestApp.HttpApi/AbpTestApp.HttpApi.csproj" />
+    <Project Path="src/AbpTestApp.MongoDB/AbpTestApp.MongoDB.csproj" />
+    <Project Path="src/AbpTestApp.Web.Host/AbpTestApp.Web.Host.csproj" />
+    <Project Path="src/AbpTestApp.Web/AbpTestApp.Web.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/AbpTestApp.Application.Tests/AbpTestApp.Application.Tests.csproj" />
+    <Project Path="test/AbpTestApp.Domain.Tests/AbpTestApp.Domain.Tests.csproj" />
+    <Project Path="test/AbpTestApp.EntityFrameworkCore.Tests/AbpTestApp.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/AbpTestApp.HttpApi.Client.ConsoleTestApp/AbpTestApp.HttpApi.Client.ConsoleTestApp.csproj" />
+    <Project Path="test/AbpTestApp.MongoDB.Tests/AbpTestApp.MongoDB.Tests.csproj" />
+    <Project Path="test/AbpTestApp.TestBase/AbpTestApp.TestBase.csproj" />
+    <Project Path="test/AbpTestApp.Web.Tests/AbpTestApp.Web.Tests.csproj" />
+  </Folder>
+</Solution>
